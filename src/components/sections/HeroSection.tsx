@@ -164,15 +164,15 @@ export function HeroSection() {
 
         {/* Right side: Editorial NanoBanana3 visual with diagonal clip-path animation on desktop */}
         <div className="relative px-4 pb-10 sm:px-6 lg:w-[43%] lg:px-0 lg:pb-0">
-          {/* Mobile / tablet clean framed card */}
-          <div className="relative overflow-hidden rounded-2xl border border-slate-200/80 shadow-md lg:hidden">
+          {/* Mobile / tablet clean framed card: portrait framing showing face + hands + wall outlet unobstructed */}
+          <div className="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-md lg:hidden">
             <img
               src={heroElectricianImg}
-              alt="Électricien SMB Électricité en intervention dans un appartement haussmannien parisien"
-              className="aspect-[4/3] w-full object-cover object-top"
+              alt="Électricien SMB Électricité en intervention sur une prise dans un appartement haussmannien parisien"
+              className="aspect-[4/5] w-full object-cover object-[center_60%]"
               loading="eager"
             />
-            <div className="absolute right-3 bottom-3 left-3 flex items-center justify-between rounded-xl border border-white/70 bg-white/92 px-3.5 py-2.5 shadow-sm backdrop-blur-md">
+            <div className="flex items-center justify-between border-t border-slate-100 bg-white px-4 py-3">
               <div>
                 <p className="text-xs font-bold text-foreground">
                   Halim · Artisan électricien à Paris 20e
