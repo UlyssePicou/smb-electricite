@@ -162,34 +162,10 @@ export function HeroSection() {
           </motion.div>
         </div>
 
-        {/* Right side: Editorial NanoBanana3 visual with diagonal clip-path animation on desktop */}
-        <div className="relative px-4 pb-10 sm:px-6 lg:w-[43%] lg:px-0 lg:pb-0">
-          {/* Mobile / tablet clean framed card: portrait framing showing face + hands + wall outlet unobstructed */}
-          <div className="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-md lg:hidden">
-            <img
-              src={heroElectricianImg}
-              alt="Électricien SMB Électricité en intervention sur une prise dans un appartement haussmannien parisien"
-              className="aspect-[4/5] w-full object-cover object-[center_60%]"
-              loading="eager"
-            />
-            <div className="flex items-center justify-between border-t border-slate-100 bg-white px-4 py-3">
-              <div>
-                <p className="text-xs font-bold text-foreground">
-                  Halim · Artisan électricien à Paris 20e
-                </p>
-                <p className="text-[11px] text-muted-foreground">
-                  Diagnostic honnête · Tarifs justes · Délais tenus
-                </p>
-              </div>
-              <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
-                <ShieldCheck className="size-4" aria-hidden="true" />
-              </span>
-            </div>
-          </div>
-
-          {/* Desktop split-screen diagonal clip-path hero visual */}
+        {/* Right side: Desktop-only split-screen diagonal clip-path hero visual */}
+        <div className="relative hidden lg:block lg:w-[43%]">
           <motion.div
-            className="relative hidden h-full min-h-[620px] w-full overflow-hidden lg:block"
+            className="relative h-full min-h-[620px] w-full overflow-hidden"
             initial={
               reduce
                 ? { clipPath: "polygon(12% 0, 100% 0, 100% 100%, 0% 100%)" }
